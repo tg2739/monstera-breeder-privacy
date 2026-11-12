@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>몬스테라 브리더 — 개인정보 처리방침</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.6em; border-bottom: 2px solid #eee; padding-bottom: 12px; }
+  h2 { font-size: 1.2em; margin-top: 32px; color: #2a7d4f; }
+  .meta { color: #777; font-size: 0.9em; }
+  ul { padding-left: 22px; }
+  .notice { background: #fff8e1; border: 1px solid #ffe082; padding: 12px 16px; border-radius: 8px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1 id="korean">개인정보 처리방침</h1>
+<p class="meta"><strong>앱 이름:</strong> 몬스테라 브리더 (Monstera Breeder)<br>
+<strong>최종 업데이트:</strong> 2026-11-12<br>
+<strong>문의:</strong> pkhg3339@gmail.com<br>
+<strong>English version:</strong> <a href="#english">jump to English ↓</a></p>
+
+<p>몬스테라 브리더(이하 "앱")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 앱이 어떤 정보를 어떤 목적으로 처리하는지 설명합니다.</p>
+
+<h2>1. 게스트 플레이 (기본)</h2>
+<p>앱은 로그인 없이 게스트로 바로 플레이할 수 있습니다. 게스트 상태에서 모든 게임 데이터(식물, 삽수, 코인, 기록 등)는 이용자 기기 내부에만 저장되며, 외부로 전송되지 않습니다.</p>
+
+<h2>2. Google 계정 연결 (선택)</h2>
+<p>이용자가 직접 "Google 계정으로 보호하기"를 선택한 경우에만 Google 로그인을 사용합니다.</p>
+<ul>
+  <li><strong>수집/사용 정보:</strong> Google 계정 식별자(uid), 이메일 주소, 표시 이름.</li>
+  <li><strong>목적:</strong> 클라우드 세이브 식별 및 기기 간 이어하기.</li>
+  <li><strong>처리 위탁:</strong> Google Firebase Authentication.</li>
+</ul>
+
+<h2>3. 클라우드 세이브 (선택)</h2>
+<p>계정 연결 후 이용자가 "클라우드에 저장"을 누르면 게임 세이브가 클라우드에 저장됩니다.</p>
+<ul>
+  <li><strong>저장 데이터:</strong> 게임 진행 데이터(식물/삽수/코인/도감/기록 등)와 요약 정보(앱 버전, 저장 시각, 식물 수, 코인, 브리더 이름, 튜토리얼 단계, 기기 모델명).</li>
+  <li><strong>저장 위치:</strong> Google Cloud Firestore (이용자 본인 uid 문서).</li>
+  <li><strong>접근 권한:</strong> 본인 uid만 접근 가능(보안 규칙).</li>
+  <li><strong>민감정보 미수집:</strong> 위치, 연락처, 사진, 통화기록 등은 수집하지 않습니다.</li>
+</ul>
+
+<h2>4. 광고 (보상형, 선택)</h2>
+<p>앱은 이용자가 보상 버튼을 직접 누른 경우에만 보상형 광고를 표시합니다. 광고가 화면에 갑자기 뜨지 않습니다.</p>
+<ul>
+  <li><strong>광고 제공:</strong> Google AdMob.</li>
+  <li><strong>사용 식별자:</strong> 광고 ID(AD_ID) — 광고 표시 및 빈도 제한 목적.</li>
+  <li>AdMob의 데이터 처리는 Google 광고 정책을 따릅니다: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>4-1. 인앱 결제 (선택)</h2>
+<p>앱 안에서 코인을 구매할 수 있습니다. 결제는 Google Play 결제 시스템이 처리하며, 앱은 카드 번호 등 결제 수단 정보를 받거나 저장하지 않습니다.</p>
+<ul>
+  <li><strong>앱이 다루는 정보:</strong> 구매 토큰, 상품 식별자, 구매 시각 — 구매한 코인을 지급하고 환불 시 회수하기 위한 기록.</li>
+  <li><strong>저장 위치:</strong> 기기 내부. Google 계정을 연결한 경우 본인 계정(uid) 아래 클라우드에도 저장됩니다.</li>
+</ul>
+
+<h2>5. 권한</h2>
+<ul>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: 클라우드 저장/광고 로드.</li>
+  <li><code>AD_ID</code>: 보상형 광고.</li>
+  <li><code>SYSTEM_ALERT_WINDOW</code>(선택): "폰 위의 덩굴" 오버레이. 이용자가 직접 켤 때만 사용하며, 다른 앱 화면을 읽거나 분석하지 않습니다.</li>
+  <li><code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>: 온실 소식 알림(삽수가 뿌리를 내렸을 때, 아침 · 밤 소식)과 오버레이 동작 알림.</li>
+  <li><code>SET_WALLPAPER</code>(선택): 온실을 배경화면으로 쓸 때. 이용자가 직접 설정할 때만 사용합니다.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code>: 이용자가 켜 둔 덩굴 오버레이를 기기를 다시 켠 뒤에도 이어서 보여 주기 위해.</li>
+</ul>
+
+<h2 id="delete-account">6. 계정 및 데이터 삭제 안내 (Account &amp; Data Deletion)</h2>
+<p><strong>앱:</strong> 몬스테라 브리더 (Monstera Breeder) · <strong>개발자 문의:</strong> pkhg3339@gmail.com</p>
+
+<p><strong>방법 1. 앱 안에서 직접 삭제(즉시, 별도 요청 불필요)</strong></p>
+<ul>
+  <li><strong>계정까지 완전히 삭제:</strong> 앱 → 설정 → 계정 → <strong>"계정 삭제"</strong>. 본인 확인(Google 재로그인)을 거친 뒤 클라우드 저장본과 계정 정보가 즉시 삭제됩니다.</li>
+  <li><strong>진행만 초기화(계정은 유지):</strong> 앱 → 설정 → 계정 → "온실 새로 시작"(연동 계정) 또는 "온실 초기화"(게스트).</li>
+  <li><strong>로컬 데이터:</strong> 앱을 기기에서 제거하면 기기에 저장된 모든 게임 데이터가 함께 삭제됩니다.</li>
+</ul>
+
+<p><strong>방법 2. 이메일로 삭제 요청</strong><br>
+아래 정보를 포함해 <a href="mailto:pkhg3339@gmail.com?subject=몬스테라브리더 계정 삭제 요청">pkhg3339@gmail.com</a> 으로 메일을 보내주세요.</p>
+<ol>
+  <li>제목에 "몬스테라브리더 계정 삭제 요청"을 적어주세요.</li>
+  <li>본문에 연동하신 Google 계정 이메일 주소를 적어주세요.</li>
+  <li>요청 확인 후 <strong>영업일 기준 7일 이내</strong>에 해당 계정(uid)의 클라우드 세이브 데이터를 삭제하고 결과를 답장으로 알려드립니다.</li>
+</ol>
+
+<p><strong>삭제되는 데이터:</strong> 이메일 주소, 표시 이름, 사용자 식별자(uid), 클라우드에 저장된 게임 진행 데이터(식물/삽수/코인/도감/기록 등) 전부.<br>
+<strong>보관될 수 있는 데이터:</strong> 없음 — 삭제 처리가 완료되면 해당 계정과 관련된 클라우드 데이터는 모두 제거되며 추가로 보관되는 항목은 없습니다. (단, 법령상 보관 의무가 발생하는 경우는 예외이며 현재 해당 사항 없음.)<br>
+<strong>로컬(기기) 데이터:</strong> 클라우드 삭제와 별개로, 기기에 남은 로컬 데이터는 앱 제거 또는 위 "방법 1"로 즉시 삭제할 수 있습니다.</p>
+
+<hr style="border:none;border-top:1px solid #eee;margin:20px 0;">
+
+<p style="color:#777;font-size:0.92em;">
+<strong>English summary —</strong> App: Monstera Breeder. To delete your account and data: (1) In-app — Settings → Account → <strong>"Delete account"</strong> removes your cloud save and account information immediately after you confirm it's you by signing in with Google again. "Start a new greenhouse" (signed-in) or "Reset guest greenhouse" (guest) only resets your progress and keeps the account. Uninstalling the app also removes all local data. (2) By email — send a request to pkhg3339@gmail.com with subject "Monstera Breeder account deletion request" and the Google account email you used; we delete your cloud save (email, display name, user ID, and all game progress data) within 7 business days and confirm by reply. No data is retained after deletion, except where required by law (not currently applicable).
+</p>
+
+<h2>7. 아동 관련</h2>
+<p>앱은 특정 연령대를 표적하지 않습니다. 광고는 보상형이며 이용자 선택 시에만 노출됩니다.</p>
+
+<h2>8. 제3자 처리자</h2>
+<ul>
+  <li>Google Firebase (Authentication, Firestore)</li>
+  <li>Google AdMob (보상형 광고)</li>
+  <li>Google Play 결제 (인앱 구매)</li>
+</ul>
+
+<h2>9. 변경</h2>
+<p>본 방침은 변경될 수 있으며, 변경 시 앱 또는 스토어 페이지를 통해 안내합니다.</p>
+
+<h2>10. 문의</h2>
+<p>개인정보 관련 문의/삭제 요청: <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a></p>
+
+<hr style="border:none;border-top:3px double #ccc;margin:48px 0;">
+
+<h1 id="english">Privacy Policy (English)</h1>
+<p class="meta"><strong>App name:</strong> Monstera Breeder<br>
+<strong>Last updated:</strong> 2026-11-12<br>
+<strong>Contact:</strong> pkhg3339@gmail.com<br>
+<strong>한국어:</strong> <a href="#korean">jump to Korean ↑</a></p>
+
+<p>Monstera Breeder (the "App") takes your privacy seriously. This policy explains what information the App processes and for what purpose.</p>
+
+<h2>1. Guest play (default)</h2>
+<p>You can start playing instantly as a guest, without signing in. While playing as a guest, all game data (plants, cuttings, coins, records, etc.) is stored only on your device and is never sent anywhere else.</p>
+
+<h2>2. Google account linking (optional)</h2>
+<p>Google Sign-In is used only if you explicitly choose to "Protect with Google account."</p>
+<ul>
+  <li><strong>Information collected/used:</strong> Google account identifier (uid), email address, display name.</li>
+  <li><strong>Purpose:</strong> Identifying your cloud save and continuing your progress across devices.</li>
+  <li><strong>Processor:</strong> Google Firebase Authentication.</li>
+</ul>
+
+<h2>3. Cloud save (optional)</h2>
+<p>After linking your account, your game save is stored in the cloud once you choose to save there.</p>
+<ul>
+  <li><strong>Data stored:</strong> game progress data (plants/cuttings/coins/Dex/records, etc.) and a summary (app version, save timestamp, plant count, coins, breeder name, tutorial step, device model).</li>
+  <li><strong>Storage location:</strong> Google Cloud Firestore (a document keyed to your own uid).</li>
+  <li><strong>Access:</strong> Only your own uid can access it (enforced by security rules).</li>
+  <li><strong>No sensitive data collected:</strong> location, contacts, photos, call records, etc. are never collected.</li>
+</ul>
+
+<h2>4. Ads (rewarded, optional)</h2>
+<p>The App only shows rewarded ads when you tap a reward button yourself. Ads never appear on screen unprompted.</p>
+<ul>
+  <li><strong>Ad provider:</strong> Google AdMob.</li>
+  <li><strong>Identifier used:</strong> Advertising ID (AD_ID) — for ad delivery and frequency capping.</li>
+  <li>AdMob's data handling follows Google's advertising policies: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>4-1. In-app purchases (optional)</h2>
+<p>You can buy coins inside the App. Payments are handled by Google Play's billing system; the App never receives or stores card numbers or other payment-method details.</p>
+<ul>
+  <li><strong>What the App handles:</strong> purchase token, product ID and purchase time — a record used to grant the coins you bought and to reverse them on a refund.</li>
+  <li><strong>Where it is stored:</strong> on your device. If you linked a Google account, also in the cloud under your own account (uid).</li>
+</ul>
+
+<h2>5. Permissions</h2>
+<ul>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: cloud save / loading ads.</li>
+  <li><code>AD_ID</code>: rewarded ads.</li>
+  <li><code>SYSTEM_ALERT_WINDOW</code> (optional): the "Vine on your screen" overlay. Used only when you turn it on yourself; it never reads or analyzes the content of other apps' screens.</li>
+  <li><code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>: greenhouse notifications (a rooted cutting, morning and evening news) and the notice shown while the overlay is running.</li>
+  <li><code>SET_WALLPAPER</code> (optional): used only when you choose to set your greenhouse as the wallpaper.</li>
+  <li><code>RECEIVE_BOOT_COMPLETED</code>: to bring back the vine overlay you turned on after the device restarts.</li>
+</ul>
+
+<h2>6. Account &amp; Data Deletion</h2>
+<p><strong>App:</strong> Monstera Breeder · <strong>Developer contact:</strong> pkhg3339@gmail.com</p>
+
+<p><strong>Method 1 — Delete directly in the app (immediate, no request needed)</strong></p>
+<ul>
+  <li><strong>Delete the account entirely:</strong> App → Settings → Account → <strong>"Delete account"</strong>. After you confirm it's you by signing in with Google again, your cloud save and account information are deleted immediately.</li>
+  <li><strong>Reset progress only (account kept):</strong> App → Settings → Account → "Start a new greenhouse" (signed-in) or "Reset guest greenhouse" (guest).</li>
+  <li><strong>Local data:</strong> uninstalling the app removes all game data stored on the device.</li>
+</ul>
+
+<p><strong>Method 2 — Request deletion by email</strong><br>
+Send an email to <a href="mailto:pkhg3339@gmail.com?subject=Monstera Breeder account deletion request">pkhg3339@gmail.com</a> including the following:</p>
+<ol>
+  <li>Put "Monstera Breeder account deletion request" in the subject line.</li>
+  <li>Include the Google account email address you signed in with.</li>
+  <li>We will delete your account's (uid) cloud save data within <strong>7 business days</strong> of confirming the request and reply to let you know it's done.</li>
+</ol>
+
+<p><strong>Data deleted:</strong> email address, display name, user identifier (uid), and all game progress data stored in the cloud (plants/cuttings/coins/Dex/records, etc.).<br>
+<strong>Data retained:</strong> none — once deletion is complete, all cloud data tied to that account is removed and nothing further is retained. (The only exception would be where retention is legally required, which is not currently applicable.)<br>
+<strong>Local (on-device) data:</strong> separately from cloud deletion, any local data remaining on your device can be removed immediately by uninstalling the app or by using "Method 1" above.</p>
+
+<h2>7. Children</h2>
+<p>The App does not target any specific age group. Ads are rewarded-only and only ever shown when the user chooses to view one.</p>
+
+<h2>8. Third-party processors</h2>
+<ul>
+  <li>Google Firebase (Authentication, Firestore)</li>
+  <li>Google AdMob (rewarded ads)</li>
+  <li>Google Play Billing (in-app purchases)</li>
+</ul>
+
+<h2>9. Changes</h2>
+<p>This policy may change over time; updates will be announced via the app or its store listing.</p>
+
+<h2>10. Contact</h2>
+<p>For privacy questions or deletion requests: <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a></p>
+
+</body>
+</html>
